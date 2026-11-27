@@ -1,0 +1,56 @@
+{
+  "n_docs": 100,
+  "operations": {
+    "insertar": {
+      "cut_positions": 7369,
+      "json": {
+        "A": 7297,
+        "B": 1,
+        "C": 0,
+        "D": 71
+      },
+      "atomic": {
+        "A": 7369,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "actualizar_todos": {
+      "cut_positions": 7299,
+      "json": {
+        "A": 41,
+        "B": 42,
+        "C": 7216,
+        "D": 0
+      },
+      "atomic": {
+        "A": 7299,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "eliminar_primero": {
+      "cut_positions": 7228,
+      "json": {
+        "A": 16,
+        "B": 3015,
+        "C": 1,
+        "D": 4196
+      },
+      "atomic": {
+        "A": 7228,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    }
+  },
+  "_environment": {
+    "tinydb": "4.9.0",
+    "python": "3.11.9",
+    "os": "Windows-10-10.0.26200-SP0",
+    "seed": 2026
+  }
+}

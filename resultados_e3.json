@@ -1,0 +1,41 @@
+{
+  "json": {
+    "trials": 60,
+    "corrupt": 0,
+    "incomplete": 0,
+    "mixed": 0,
+    "consistent": 60,
+    "max_lost": 0,
+    "median_lost": 0.0,
+    "trials_with_loss": 0,
+    "median_acked": 1157.0
+  },
+  "cache1000": {
+    "trials": 60,
+    "corrupt": 0,
+    "incomplete": 0,
+    "mixed": 0,
+    "consistent": 60,
+    "max_lost": 960,
+    "median_lost": 450.5,
+    "trials_with_loss": 60,
+    "median_acked": 3563.0
+  },
+  "cache10": {
+    "trials": 60,
+    "corrupt": 0,
+    "incomplete": 0,
+    "mixed": 0,
+    "consistent": 60,
+    "max_lost": 9,
+    "median_lost": 5.0,
+    "trials_with_loss": 46,
+    "median_acked": 2930.0
+  },
+  "_environment": {
+    "tinydb": "4.9.0",
+    "python": "3.11.9",
+    "os": "Windows-10-10.0.26200-SP0",
+    "seed": 2026
+  }
+}

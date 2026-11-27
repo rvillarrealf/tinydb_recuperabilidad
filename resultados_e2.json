@@ -1,0 +1,30 @@
+{
+  "json": {
+    "trials": 150,
+    "corrupt": 0,
+    "incomplete": 0,
+    "mixed": 0,
+    "consistent": 150,
+    "max_lost": 0,
+    "median_lost": 0.0,
+    "trials_with_loss": 0,
+    "median_acked": 106.5
+  },
+  "atomic": {
+    "trials": 150,
+    "corrupt": 0,
+    "incomplete": 0,
+    "mixed": 0,
+    "consistent": 150,
+    "max_lost": 0,
+    "median_lost": 0.0,
+    "trials_with_loss": 0,
+    "median_acked": 36.0
+  },
+  "_environment": {
+    "tinydb": "4.9.0",
+    "python": "3.11.9",
+    "os": "Windows-10-10.0.26200-SP0",
+    "seed": 2026
+  }
+}
